@@ -1,0 +1,14 @@
+.venv/
+outputs/
+data/
+pretrained/
+results/
+__pycache__/
+*.pyc
+*.log
+*.pid
+.pytest_cache/
+logs/
+runs/
+temp/
+run_copy.sh
